@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Disallow: /hi/thanks.html
+Disallow: /mr/thanks.html
+Disallow: /404.html
+
+Sitemap: https://www.absolute-attestation.com/sitemap.xml
